@@ -1,0 +1,29 @@
+Item1,Item2,Correlation,Relation
+bread,butter,0.612372,Positive
+bread,cheese,0.196116,Positive
+bread,coffee,-0.583333,Negative
+bread,eggs,-0.294174,Negative
+bread,honey,-0.272166,Negative
+bread,jam,0.408248,Positive
+bread,milk,-0.353553,Negative
+butter,cheese,0.320256,Positive
+butter,coffee,-0.272166,Negative
+butter,eggs,-0.480384,Negative
+butter,honey,-0.444444,Negative
+butter,jam,0.388889,Positive
+butter,milk,-0.288675,Negative
+cheese,coffee,-0.196116,Negative
+cheese,eggs,-0.153846,Negative
+cheese,honey,-0.320256,Negative
+cheese,jam,-0.320256,Negative
+cheese,milk,-0.138675,Negative
+coffee,eggs,-0.196116,Negative
+coffee,honey,-0.0680414,Negative
+coffee,jam,-0.0680414,Negative
+coffee,milk,0,No relation
+eggs,honey,0.0800641,Positive
+eggs,jam,-0.320256,Negative
+eggs,milk,0.27735,Positive
+honey,jam,-0.111111,Negative
+honey,milk,0,No relation
+jam,milk,-0.57735,Negative
